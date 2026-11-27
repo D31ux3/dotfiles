@@ -55,6 +55,7 @@ sudo install -Dm644 ~/dotfiles/Configs/etc/systemd/zram-generator.conf /etc/syst
 |---|---|
 | `~/.gitconfig` | Holds your name and email. `install.sh` adds the LFS and delta settings to it |
 | `~/.config/hypr/conf/monitors_local.lua` | Per-machine monitors, generated automatically (in `.gitignore`) |
+| `~/.config/hypr/conf/input_local.lua` | Per-machine mouse speed in DPI (in `.gitignore`) |
 
 ## How to add things
 

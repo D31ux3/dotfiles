@@ -1,4 +1,5 @@
 Configs/.config/hypr/conf/monitors_local.lua
+Configs/.config/hypr/conf/input_local.lua
 # Colors from the wallpaper, written by matugen (templates in Configs/.config/matugen/templates)
 Configs/.config/waybar/colors/colors.css
 Configs/.config/swaync/colors.css

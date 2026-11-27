@@ -113,7 +113,8 @@ Set by **awww** through `scripts/wallpaper.sh`. Wallpapers live in `Assets/Pictu
 ## Keyboard and input
 
 - **US international with AltGr** layout: a US keyboard with the Spanish characters on `AltGr` (see [Keybindings](keybindings.md#spanish-characters)).
-- Mouse without acceleration, and a three-finger touchpad swipe to switch workspaces.
+- Mouse without acceleration (`flat` profile), and a three-finger touchpad swipe to switch workspaces.
+- **Mouse speed per machine**: create `~/.config/hypr/conf/input_local.lua` (not versioned) with `return { mouse_dpi = 1600, dpi = 800 }`. `mouse_dpi` is what the mouse is set to in hardware and `dpi` is how fast you want it to feel (from 0 to twice `mouse_dpi`). Hyprland reloads when you save it. To change the mouse's real DPI use Piper (`piper`, many Logitech/Razer/SteelSeries mice).
 
 ## Devices
 
