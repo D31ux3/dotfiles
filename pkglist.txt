@@ -90,6 +90,7 @@ dolphin
 ark                 # compressed files
 firefox
 discord
+obsidian            # notes
 mpv
 obs-studio
 
